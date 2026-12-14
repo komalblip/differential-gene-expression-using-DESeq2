@@ -31,7 +31,7 @@ Does CHCHD10 knockdown modulate stress-response and lineage plasticity programs 
 
 ### 1. Sample Clustering (PCA) & Differential Expression (Volcano Plot)
 ![PCA Plot](plots/PCA_plot.png)
-![Volcano Plot](plots/volcano_plot.png)
+![Volcano Plot](plots/volcano.png)
 * *Takeaway:* Samples separated across CHCHD10 knockdown vs. control, with significantly up- and downregulated genes (padj < 0.05).
 
 ### 2. Hub-Gene Interaction Network
